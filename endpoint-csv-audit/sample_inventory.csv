@@ -1,0 +1,4 @@
+asset_tag,serial_number,status
+DEMO-001,SYNTHETIC001,deployed
+DEMO-002,SYNTHETIC002,in_stock
+DEMO-003,SYNTHETIC003,in_repair
